@@ -1,0 +1,22 @@
+# Dependencies
+/node_modules
+/npm-debug.log*
+/yarn-error.log*
+/pnpm-debug.log*
+
+# Build/Deployment
+/dist
+/build
+/coverage
+
+# Environment Variables and Secrets
+.env
+.env.development
+.env.production
+.env.*.local
+*.pem
+
+# Editor/OS Specific Files
+.vscode/
+.idea/
+.DS_Store
